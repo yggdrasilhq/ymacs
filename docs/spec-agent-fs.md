@@ -122,7 +122,7 @@ lifecycle hooks:
 
 ```
 1042	command	{"ts":…,"win":"w1","buf":"b3","name":"find-file","args":["foo.lisp"],"origin":"human"}
-1043	delta	{"ts":…,"buf":"b3","op":"replace","addr":"#812,#900","rev":90,"origin":"agent:zcode-jojo"}
+1043	delta	{"ts":…,"buf":"b3","op":"replace","addr":"#812,#900","rev":90,"origin":"agent:zcode-laptop"}
 1044	lifecycle	{"ts":…,"buf":"b3","event":"save","rev":91}
 ```
 

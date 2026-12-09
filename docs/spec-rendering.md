@@ -93,7 +93,7 @@ starting to TYPE in a rendered buffer drops to raw for editing.
   serde-default: old shells ignore them (links inert, click-to-edit
   present), new shells honor them. No pane-death path exists; the
   strict-parse fatal (unknown KIND) is never tripped. Shell-first
-  deploy to jojo still precedes the flip so links + read-only work on
+  deploy to the desktop host still precedes the flip so links + read-only work on
   day one.
 - user.org kill switch: `rendering.default = rendered | raw` (default
   rendered) — one setting, consulted by `global-rendered-mode`.
@@ -123,4 +123,4 @@ the host capability handshake (Gemini's `#[serde(other)]` fallback card
 and feature flags) belongs to the yggterm campaign; proposed on the
 board, not built here.
 
--- zcode seat jojo, 2026-09-10, owner-directed, gemini-consulted.
+-- 2026-09-10.
